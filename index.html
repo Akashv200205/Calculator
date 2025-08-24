@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="scripts.js"></script>
+    <div class="calculator">
+  <!-- <div class="calculator__output" id="result">0</div> -->
+  <input type="text" id="result" placeholder="0">
+  <div class="calculator__keys">
+    <button onclick="displayNumber('+')" class="calculator__key calculator__key--operator">+</button>
+    <button onclick="displayNumber('-')" class="calculator__key calculator__key--operator">-</button>
+    <button onclick="displayNumber('*')" class="calculator__key calculator__key--operator">x</button>
+    <button onclick="displayNumber('/')" class="calculator__key calculator__key--operator">÷</button>
+    <button onclick="displayNumber(7)" class="calculator__key">7</button>
+    <button onclick="displayNumber(8)" class="calculator__key">8</button>
+    <button onclick="displayNumber(9)" class="calculator__key">9</button>
+    <button onclick="displayNumber(4)" class="calculator__key">4</button>
+    <button onclick="displayNumber(5)" class="calculator__key">5</button>
+    <button onclick="displayNumber(6)" class="calculator__key">6</button>
+    <button onclick="displayNumber(1)" class="calculator__key">1</button>
+    <button onclick="displayNumber(2)" class="calculator__key">2</button>
+    <button onclick="displayNumber(3)" class="calculator__key">3</button>
+    <button onclick="displayNumber(0)" class="calculator__key">0</button>
+    <button onclick="lastDigit()" class="calculator__key">Back</button>
+    <button onclick="clearText()" class="calculator__key">AC</button>
+    <button onclick="calculation()" class="calculator__key calculator__key--enter">=</button>
+  </div>
+</div>
+
+
+
+</body>
+</html>
